@@ -1,6 +1,6 @@
 # Please notice:
 ### This software needs an Album-Art-Tool running on your Volumio-Device!
-#### Album-Art-Tool is integrated in the NR1-UI (you need to select it during setup), if you don't use NR1-UI, please install [this]() on your Volumio device.
+#### Album-Art-Tool is integrated in the NR1-UI (you need to select it during setup), if you don't use NR1-UI, please install [this](https://github.com/Maschine2501/Album-Art-Tool) on your Volumio device.
 
 ```
 git clone https://github.com/Maschine2501/NR1-UI-Remote.git
