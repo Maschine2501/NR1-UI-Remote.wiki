@@ -46,6 +46,7 @@ network={
  ssid="<Name of your wireless LAN>"
  psk="<Password for your wireless LAN>"
 }
+```
 * Remember to customize it for your Network (SSID, PW) and your Country!
 * save the file
 
